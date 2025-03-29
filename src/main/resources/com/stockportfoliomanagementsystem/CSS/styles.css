@@ -1,0 +1,203 @@
+/* Global Anchor Pane Styling */
+f.anchorPane {
+    -fx-pref-height: 660;
+    -fx-pref-width: 1200;
+    -fx-background-color: linear-gradient(from 25% 25% to 100% 100%, #23729E, #15475B);
+}
+
+/* Container Panels */
+.container_ {
+    -fx-background-color: rgba(255,255,255,0.15);
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+}
+
+/* Buttons */
+.gradientButton {
+    -fx-background-color: linear-gradient(from 25% 25% to 100% 100%, #23729E, #23729E);
+    -fx-background-radius: 7;
+    -fx-text-fill: #0E2C3F;
+}
+
+.loginContainer {
+    -fx-background-color: rgba(255,255,255,0.75);
+    -fx-background-radius: 15;
+}
+
+.login-button {
+    -fx-background-color: #23729E;
+    -fx-text-fill: #a2e5fa;
+    -fx-font-weight: bold;
+    -fx-font-size: 14;
+}
+
+.login-button:hover {
+    -fx-background-color: linear-gradient(from 25% 25% to 100% 100%, #15475B, #23729E);
+    -fx-text-fill: white;
+}
+
+/* Utility Lines */
+.line-color {
+    -fx-background-color: #1B2B35;
+}
+
+/* Transparent Button */
+.button-transparent {
+    -fx-background-color: rgba(255,255,255,0.2);
+    -fx-background-radius: 15;
+    -fx-text-fill: #0E2C3F;
+}
+
+.button-transparent:hover {
+    -fx-background-color: rgba(35, 114, 158, 0.8);
+    -fx-background-radius: 15;
+    -fx-text-fill: white;
+}
+
+/* Icons */
+.svgIcons {
+    -fx-pref-width: 1.333em;
+    -fx-pref-height: 1.333em;
+}
+
+/* Charts */
+.default-color0.chart-pie { -fx-pie-color: #23729E; }
+.default-color1.chart-pie { -fx-pie-color: #A7D3F2; }
+.default-color2.chart-pie { -fx-pie-color: #15475B; }
+.default-color3.chart-pie { -fx-pie-color: #36A3DB; }
+.default-color4.chart-pie { -fx-pie-color: #15475B; }
+.default-color5.chart-pie { -fx-pie-color: #0E2C3F; }
+.default-color6.chart-pie { -fx-pie-color: #71C9F2; }
+
+.chart-pie-label-line { -fx-stroke: #0E2C3F; }
+.chart-pie-label {
+    -fx-fill: #0E2C3F;
+    -fx-font-weight: bold;
+}
+
+.default-color0.chart-bar { -fx-bar-fill: #23729E; }
+.default-color0.chart-series-line { -fx-stroke: #23729E; }
+.default-color1.chart-series-line { -fx-stroke: #15475B; }
+.default-color2.chart-series-line { -fx-stroke: #36A3DB; }
+
+.default-color0.chart-legend-item-symbol { -fx-background-color: #23729E; }
+.default-color1.chart-legend-item-symbol { -fx-background-color: #15475B; }
+.default-color2.chart-legend-item-symbol { -fx-background-color: #36A3DB; }
+
+.axis-label { -fx-text-fill: #0E2C3F; }
+.chart-title {
+    -fx-font-family: Calibri;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0E2C3F;
+}
+.axis {
+    -fx-fill: #0E2C3F;
+    -fx-tick-label-fill: #0E2C3F;
+}
+
+/* Effects */
+.shadow {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10.0,0.0,0.0,10.0);
+	
+}
+.shadowtitle {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10.0,0.0,0.0,10.0);
+	-fx-text-fill: #edf9fc;
+}
+/* Buttons + Selections */
+.selected-button {
+    -fx-background-color: transparent;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-text-fill: #0E2C3F;
+}
+
+.selected-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: white;
+}
+
+.button_radius {
+    -fx-background-radius: 5;
+}
+
+/* Table */
+.table_properties {
+    -fx-font-family: Calibri;
+    -fx-font-size: 14;
+    -fx-border-color: white;
+    -fx-text-fill: #0E2C3F;
+}
+
+.table_pane {
+    -fx-background-radius: 10;
+    -fx-background-color: white;
+}
+
+/* Anchors */
+.anchorPane_newWindow {
+    -fx-background-color: linear-gradient(from 25% 25% to 100% 100%, #23729E, #15475B);
+    -fx-pref-height: 620;
+    -fx-pref-width: 850;
+}
+.anchorPane_newWindow_high {
+    -fx-background-color: linear-gradient(from 25% 25% to 100% 100%, #23729E, #15475B);
+    -fx-pref-height: 820;
+    -fx-pref-width: 850;
+}
+.anchorPane_newWindow2 {
+    -fx-background-color: #23729E;
+    -fx-pref-height: 620;
+    -fx-pref-width: 850;
+}
+
+/* Fonts */
+.font_calibi {
+    -fx-font-family: Calibri;
+    -fx-text-fill: #0E2C3F;
+}
+
+/* Status Buttons */
+.red-button {
+    -fx-background-color: #d05252;
+    -fx-text-fill: #0E2C3F;
+}
+.red-button:hover {
+    -fx-background-color: linear-gradient(from 25% 25% to 100% 100%, #f14e6c, #a80418);
+    -fx-text-fill: white;
+}
+.yellow-button {
+    -fx-background-color: #e5e565;
+    -fx-text-fill: #0E2C3F;
+}
+.yellow-button:hover {
+    -fx-background-color: linear-gradient(from 25% 25% to 100% 100%, #d3c441, #b49104);
+    -fx-text-fill: white;
+}
+
+/* Misc */
+.black_border { -fx-border-color: black; }
+.selected-button_notTransparent {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: #0E2C3F;
+}
+.selected-button_notTransparent:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.4);
+    -fx-text-fill: white;
+}
+.container_Button {
+
+	    -fx-background-color: rgba(147, 202, 255, 0.25); /* light transparent blue */
+	    -fx-background-radius: 15;
+	    -fx-border-radius: 15;
+	
+}
+
+.container_Button:hover {
+    -fx-background-color: rgba(35, 114, 158, 0.5); /* slightly deeper on hover */
+    -fx-text-fill: white;
+}
+.text_center {
+    -fx-text-alignment: center;
+    -fx-text-fill: #0E2C3F;
+}
