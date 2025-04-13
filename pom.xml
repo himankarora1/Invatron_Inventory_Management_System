@@ -5,9 +5,9 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
-    <artifactId>Stock-Portfolio-Management-System</artifactId>
+    <artifactId>Invatron-Inventory-Management-System</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>Stock Portfolio Management System</name>
+    <name>Invatron Inventory Management System</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -121,7 +121,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
                 <configuration>
-                    <mainClass>com.stockportfoliomanagementsystem/com.stockportfoliomanagementsystem.Main</mainClass>
+                    <mainClass>com.invatron/com.invatron.Main</mainClass>
                     <options>
                         <option>--module-path</option>
                         <option>${path.to.fx}</option>
@@ -137,7 +137,7 @@
     <artifactId>exec-maven-plugin</artifactId>
     <version>3.1.0</version>
     <configuration>
-        <mainClass>com.stockportfoliomanagementsystem.Main</mainClass>
+        <mainClass>com.invatron.Main</mainClass>
         <arguments>
             <argument>-XstartOnFirstThread</argument>
             <argument>--module-path</argument>

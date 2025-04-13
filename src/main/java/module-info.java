@@ -1,4 +1,4 @@
-module com.stockportfoliomanagementsystem {
+module com.invatron {
     requires javafx.controls;
     requires javafx.fxml;
     requires java.sql;
@@ -13,15 +13,15 @@ module com.stockportfoliomanagementsystem {
     requires de.jensd.fx.glyphs.fontawesome;
     requires org.apache.pdfbox;
 
-    opens com.stockportfoliomanagementsystem to javafx.fxml;
-    opens com.stockportfoliomanagementsystem.PortfolioManager to javafx.fxml;
-    opens com.stockportfoliomanagementsystem.HRManager to javafx.fxml;
-    opens com.stockportfoliomanagementsystem.AccountingManager to javafx.fxml;
-    opens com.stockportfoliomanagementsystem.StockKeeper to javafx.fxml;
+    opens com.invatron to javafx.fxml;
+    opens com.invatron.PortfolioManager to javafx.fxml;
+    opens com.invatron.HRManager to javafx.fxml;
+    opens com.invatron.AccountingManager to javafx.fxml;
+    opens com.invatron.StockKeeper to javafx.fxml;
 
-    exports com.stockportfoliomanagementsystem;
-    exports com.stockportfoliomanagementsystem.PortfolioManager;
-    exports com.stockportfoliomanagementsystem.HRManager;
-    exports com.stockportfoliomanagementsystem.AccountingManager;
-    exports com.stockportfoliomanagementsystem.StockKeeper;
+    exports com.invatron;
+    exports com.invatron.PortfolioManager;
+    exports com.invatron.HRManager;
+    exports com.invatron.AccountingManager;
+    exports com.invatron.StockKeeper;
 }
